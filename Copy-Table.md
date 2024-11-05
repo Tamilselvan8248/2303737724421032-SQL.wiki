@@ -1,7 +1,9 @@
 CREATE TABLE products_copy AS
 SELECT * FROM products;
 
-![image](https://github.com/user-attachments/assets/e2f21549-42b6-4930-9294-e1103092888b)CREATE TABLE products_filtered AS
+![image](https://github.com/user-attachments/assets/e2f21549-42b6-4930-9294-e1103092888b)
+
+CREATE TABLE products_filtered AS
 
 SELECT product_id, product_name, price
 FROM products
