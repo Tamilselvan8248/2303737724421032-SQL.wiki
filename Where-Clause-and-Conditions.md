@@ -30,3 +30,8 @@ SELECT * FROM products
 WHERE (category IN ('Electronics', 'Books')) AND price BETWEEN 100 AND 200;
 
 ![image](https://github.com/user-attachments/assets/36bfa0d9-c997-44cb-a0a0-b60f021cf8a9)
+
+ELECT * FROM products
+WHERE name LIKE '%Phone%';
+
+![image](https://github.com/user-attachments/assets/5b3b870e-a56a-4810-86ed-dbfb224e7bd0)
