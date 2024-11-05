@@ -1,21 +1,42 @@
-CREATE DATABASE my_library;
-USE my_library
-
-CREATE TABLE books (
-    book_id INT PRIMARY KEY AUTO_INCREMENT,
-    title VARCHAR(100) NOT NULL,
-    author VARCHAR(50) NOT NULL,
-    genre VARCHAR(30),
-    publication_year INT,
-    price DECIMAL(10,2)
+CREATE TABLE products (
+    product_id INT PRIMARY KEY,
+    name VARCHAR(50) NOT NULL,
+    price DECIMAL(10,2) NOT NULL,
+    quantity INT NOT NULL
 );
 
-INSERT INTO books (title, author, genre, publication_year, price)
+INSERT INTO products (product_id, name, price, quantity)
 VALUES
-('To Kill a Mockingbird', 'Harper Lee', 'Fiction', 1960, 12.99),
-('Pride and Prejudice', 'Jane Austen', 'Romance', 1813, 9.99),
-('The Lord of the Rings', 'J.R.R. Tolkien', 'Fantasy', 1954, 19.99),
-('1984', 'George Orwell', 'Dystopian', 1949, 11.99),
-('The Catcher in the Rye', 'J.D. Salinger', 'Coming-of-age', 1951, 10.99);
- 
-![Screenshot 2024-11-04 185500](https://github.com/user-attachments/assets/36bce12d-2168-485e-bf10-449de16993b5)
+  (1, 'Laptop', 899.99, 10),
+  (2, 'Smartphone', 599.99, 20),
+  (3, 'Tablet', 399.99, 15),
+  (4, 'Headphones', 99.99, 30),
+  (5, 'Smartwatch', 199.99, 25);
+
+![image](https://github.com/user-attachments/assets/d6c55473-e890-4981-a8a5-13c455a3f74e)
+
+DROP TABLE products;
+
+![Screenshot 2024-11-05 130359](https://github.com/user-attachments/assets/18fc2f54-b1aa-481d-9bfb-0208f4986fb4)
+
+
+ALTER TABLE products
+ADD COLUMN category VARCHAR(30);
+
+![Screenshot 2024-11-05 130532](https://github.com/user-attachments/assets/9493857c-abe7-4c8f-abb0-028274469b9a)
+
+
+UPDATE products
+SET category = 'Electronics'
+WHERE product_id IN (1, 2, 3, 4, 5);
+
+![image](https://github.com/user-attachments/assets/cec91700-218e-448d-bd69-40857a3e4754)
+
+SELECT * FROM products;
+
+![image](https://github.com/user-attachments/assets/d96bab67-bb04-4f2b-a940-ed6ac92a0251)
+
+SELECT product_id, name, price
+FROM products;
+
+![image](https://github.com/user-attachments/assets/6f2005a1-bbd2-40b4-8758-5244c2030d4f)
